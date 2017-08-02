@@ -6,4 +6,4 @@ This page is under development and will hopefully get better.
 
 Some of our scripts use resources installed on our own Gene Pattern Server and referred to as declared in the server configuration file **GenePatternServer/resources/custom.properties**.
 
-In order to have these scrip work on your own server you will need to create similar links to the place where the executables are installed on your machine.
+In order to have our scripts work on your own server, you will need to create similar links to the locations where the executables are installed on your machine.
